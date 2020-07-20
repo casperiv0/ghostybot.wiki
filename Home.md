@@ -1,1 +1,1 @@
-Welcome to the ghostybot wiki!
+[View Installation](https://github.com/Dev-CasperTheGhost/ghostybot/wiki/Installation)
